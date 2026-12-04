@@ -19,8 +19,7 @@ repo's `appcast.xml` feeds the app's built-in auto-updater.
 - **Built for agent work** — typed links and a working branch per task,
   relations, milestones, and a project wiki agents search before asking again.
 - **What needs you, in one place** — Waiting on you, Activity and Decisions
-  pages, notifications when an agent needs you, and ✋ / ⚡ counts in the menu
-  bar.
+  pages, notifications when an agent needs you, and a menu-bar menu with both lists.
 - **Claude Code hooks (opt-in)** — install them from Settings: a project brief
   at session start, context back after a compaction, and approval questions in
   QuestBits for risky calls (push, release, merge…) in a project's folder.

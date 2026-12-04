@@ -181,16 +181,14 @@ extension AppDelegate: UNUserNotificationCenterDelegate {
 
 // MARK: - Menu bar
 
-/// The menu-bar title: the QuestBits logo, then "✋ N" for what waits on the user
-/// (`waitingOnYou.count`) and "⚡ M" for the tasks being worked on (`workingTasks`), "·"
-/// between them, all drawn as one template image (`MenuBarIcon`). A zero count is left out,
-/// so with nothing waiting or working only the logo shows.
+/// The menu-bar title: the QuestBits logo alone (`MenuBarIcon`). The waiting-on-you and
+/// working counts are in the dropdown's section headers and the accessibility label.
 struct MenuBarLabel: View {
     @ObservedObject var model: AppModel
 
     var body: some View {
         let waiting = model.waitingOnYou.count, working = model.workingTasks.count
-        Image(nsImage: MenuBarIcon.image(waiting: waiting, working: working))
+        Image(nsImage: MenuBarIcon.image)
             .accessibilityLabel(Self.spoken(waiting: waiting, working: working))
     }
 

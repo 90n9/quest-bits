@@ -17,6 +17,13 @@ hand-pushed `v*` tag). Source history and tags live in the public
 
 _Nothing yet._
 
+## [1.6.1] - 2026-12-04
+
+### Changed
+
+- **The menu-bar item is one icon.** It shows only the QuestBits logo, without the
+  ✋ and ⚡ counts, so it takes less room. The counts are still in its menu.
+
 ## [1.6.0] - 2026-10-31
 
 ### Added
