@@ -11,7 +11,7 @@ your tasks while you keep the overview.
   progress; the open app reflects changes within ~1.5 s. Agents claim tasks,
   leave you questions and keep working, and record their decisions.
 - **One place for what needs you.** Waiting on you, Activity and Decisions pages
-  in the sidebar; the menu-bar item shows ✋ waiting-on-you and ⚡ working counts.
+  in the sidebar; the menu-bar item lists what waits on you and what is being worked on.
 - **Tiny & native.** ~860 KB app, ~450 KB DMG. Pure Swift, no Electron/Node.
 
 ---
@@ -99,8 +99,8 @@ project's decisions and notes, searchable), **Guide** and **Questions**.
   **Disagree** with a reason: the agent gets it as an answered question.
 
 ### Menu bar
-The menu-bar item shows ✋ N (things waiting on you) and ⚡ M (tasks being
-worked on); zero counts are hidden. Its menu lists the first few of each and
+The menu-bar item is the QuestBits icon. Its menu shows how many things wait on
+you and how many tasks are being worked on, lists the first few of each and
 brings the window back. With **Settings → Notifications → Notify me when an
 agent needs me**, a new question, a task set waiting on you or a session waiting
 at its terminal also posts a notification.
